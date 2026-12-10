@@ -1,0 +1,14 @@
+.env
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+
+
+*.log
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+.local/
+services/gateway/recordings/
