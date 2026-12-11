@@ -1,0 +1,43 @@
+{
+  "model_type": "1d_cnn_regression",
+  "target": "(utt_fluency + utt_prosodic) / 20; proxy, not direct rhythm or confidence label",
+  "dataset": "seba3y/speechocean762",
+  "n_selected": 5000,
+  "n_valid": 5000,
+  "sample_rate": 16000,
+  "n_fft": 1024,
+  "hop_length": 256,
+  "n_frames": 128,
+  "features": [
+    "log_rms",
+    "zcr",
+    "spectral_centroid",
+    "spectral_bandwidth",
+    "spectral_flux",
+    "onset_strength"
+  ],
+  "scaler_mean": [
+    2.325707197189331,
+    0.163075253367424,
+    0.2615983486175537,
+    0.22929739952087402,
+    0.22572551667690277,
+    2.295816659927368
+  ],
+  "scaler_std": [
+    1.4670201539993286,
+    0.1456691324710846,
+    0.1375207006931305,
+    0.057845339179039,
+    0.058636877685785294,
+    1.7896475791931152
+  ],
+  "clip_scaled_features": 8,
+  "speaker_disjoint_split": true,
+  "seed": 42,
+  "train_count": 3500,
+  "val_count": 740,
+  "test_count": 760,
+  "score_multiplier": 100,
+  "caution": "Only a fluency/prosody proxy. Needs external rhythm-specific evaluation."
+}
