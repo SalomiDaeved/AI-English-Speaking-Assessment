@@ -11,4 +11,30 @@ frontend/node_modules/
 frontend/dist/
 frontend/.env.local
 .local/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Whisper downloaded models
+models/whisper/
+
+# Test cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Frontend dependencies and builds
+node_modules/
+frontend/dist/
+
+# Local recordings
 services/gateway/recordings/

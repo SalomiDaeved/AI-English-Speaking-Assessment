@@ -1,0 +1,3 @@
+Model,MAE (0-100),RMSE (0-100),Pearson r,Spearman rho
+Mean baseline,11.511,14.722,,
+1D-CNN,7.278,10.109,0.749,0.722
